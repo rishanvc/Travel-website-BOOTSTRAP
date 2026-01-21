@@ -1,0 +1,39 @@
+/* .c-item{
+    height: 480px;
+}
+.c-img{
+    height: 100%;
+    object-fit: cover;
+    filter:brightness(0.6);
+} */
+.overview{
+    height: 180px;
+    background-color: rgb(205, 229, 250);
+}
+
+
+/* Set a fixed height for carousel items */
+#hero-carousel .c-item {
+  height: 80vh; /* adjust as needed, 80% of viewport height */
+}
+
+/* Make images cover the carousel area */
+#hero-carousel .c-image {
+  height: 100%;
+  width: 100%;
+  object-fit: cover; /* ensures image covers area without stretching */
+}
+
+.card-img-top {
+  height: 220px;          /* choose any height you want */
+  object-fit: cover;     /* crops image without distortion */
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}

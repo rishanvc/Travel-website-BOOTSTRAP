@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boostrap project 2</title>
+    <link rel="stylesheet" href="/css/bootstrap.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand text-uppercase" href="#">SkyDot Tours   </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+      
+        <li class="nav-item">
+          <a class="nav-link" href="#packages">Packages</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#faq">FAQ</a>
+        </li>
+       
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<main>
+
+    <section class="modal fade" tabindex="-1" id="booking">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Book a tour</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form action="#">
+            <div class="row g-2">
+                <div class="col-sm-6">
+            <div class="form-floating">
+                <input id="email" type="email" class="form-control" placeholder="enter your email">
+                <label for="email">Email Address:</label>
+            </div>
+            </div>
+            
+            <div class="col-sm-6">
+              <div class="form-floating">
+                <select id="select" class="form-select">
+                    <option>India, Delhi - 15000</option>
+                    <option>India, Hydrabad - 20000</option>
+                    <option>India, Kerala - 25000</option>
+                    </select>
+                <label for="select">Pick a Tour</label>
+                </div>  
+            </div>
+            </div>
+
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Check out</button>
+      </div>
+    </div>
+  </div>
+    </section>
+
+<section id="hero-carousel" class="carousel slide" data-bs-ride="carousel">
+
+ <div class="carousel-indicators">
+    <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="0" class="active" ></button>
+    <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#hero-carousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active c-item">
+      <img src="./images/img1.jpg" class="d-block w-100 c-image" alt="...">
+       <div class="carousel-caption top-0 mt-4  d-md-block">
+        <p class="fs-3 mt-5 text-uppercase">Discover the hidden world</p>
+        <h1 class="display-1 fw-bolder">SkyDot Tours</h1>
+        <button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal" data-bs-target="#booking">Book a tour</button>
+      </div>
+    </div>
+    <div class="carousel-item c-item">
+      <img src="./images/img2.jpg" class="d-block w-100 c-image" alt="...">
+       <div class="carousel-caption top-0 mt-4  d-md-block">
+        <p class="fs-3 mt-5 text-uppercase">The season has arrived</p>
+        <h1 class="display-1 fw-bolder text-uppercase">3 available tours</h1>
+        <button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal" data-bs-target="#booking">Book a tour</button>
+      </div>
+    </div>
+    <div class="carousel-item c-item">
+     <img src="./images/img3.jpg" class="d-block w-100 c-image" alt="...">
+       <div class="carousel-caption top-0 mt-4  d-md-block">
+        <p class="fs-3 mt-5 text-uppercase">Destination activities</p>
+        <h1 class="display-1 fw-bolder text-uppercase">Go glacier hicking</h1>
+        <button class="btn btn-primary px-4 py-2 fs-5 mt-5" data-bs-toggle="modal" data-bs-target="#booking">Book a tour</button>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#hero-carousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" a></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#hero-carousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" a></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</section>
+
+<section class="overview ">
+<div class="container h-100 d-flex align-items-center">
+  <div class="row w-100 text-center fs-4">
+  <div class="col-xl">
+    <i class="bi bi-airplane-fill me-2"></i>
+    3 amazing destinations
+  </div>
+  <div class="col-xl">
+    <i class="bi bi-wallet2 me-2"></i>
+    Only pay 5% up front
+  </div>
+  <div class="col-xl">
+    <i class="bi bi-check-circle me-2"></i>
+    1000's of customers
+  </div>
+  </div>
+</div>
+</section>
+
+<section id="packages" class="pt-md-5">
+  <h2 class="text-center my-5">Packages</h2>
+  <div class="container">
+    <div class="row ms-5">
+      
+      <!-- Card 1 -->
+      <div class="col-lg-4 d-flex mb-4">
+        <div class="card h-100 d-flex flex-column">
+          <img src="images/img4.jpg" class="card-img-top" alt="Taj Mahal">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-center">Taj Mahal</h5>
+            <p class="card-text text-center">The Taj Mahal is a white marble mausoleum in Agra.</p>
+            <div class="mt-auto text-center">
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking">Book a Tour</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-lg-4 d-flex mb-4">
+        <div class="card h-100 d-flex flex-column">
+          <img src="images/img5.jpg" class="card-img-top" alt="Eiffel Tower">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-center">Eiffel Tower</h5>
+            <p class="card-text text-center">The Eiffel Tower is an iconic iron landmark in Paris.</p>
+            <div class="mt-auto text-center">
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking">Book a Tour</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-lg-4 d-flex mb-4">
+        <div class="card h-100 d-flex flex-column">
+          <img src="images/img6.jpg" class="card-img-top" alt="Lake Baikal">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title text-center">Lake Baikal</h5>
+            <p class="card-text text-center">Lake Baikal in Siberia, Russia.</p>
+            <div class="mt-auto text-center">
+              <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#booking">Book a Tour</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="faq" class="py-md-5">
+
+<h2 class="my-5 text-center">FAQ</h2>
+
+<div class="accordion w-75 mx-auto" id="accordionExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingOne">
+      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+        <strong>How long are the trips?</strong>
+      </button>
+    </h2>
+    <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+      trips usually last from three to seven days, offering a well-paced, immersive experience filled with sightseeing, adventure, and cultural exploration
+        </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingTwo">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+        <strong>Is the flight included</strong>
+      </button>
+    </h2>
+    <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+       Yes , the flight is included.
+      </div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header" id="headingThree">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+        <strong>Can I cancel the trip?</strong>
+      </button>
+    </h2>
+    <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
+      <div class="accordion-body">
+        Yes, you can cance trip any time.Refund will be credited on the basis of our policy.
+      </div>
+    </div>
+  </div>
+</div>
+
+</section>
+
+</main>
+
+<footer class="bg-dark py mt-4">
+<div class="container text-light text-center">
+<p class="display-5" mb-3>SkyDot Tours
+</p>
+<small class="text-white-50">&copy;Copyright by ByteGrad. All rights reserved.
+</small>
+</div></footer>
+  
+
+        <!--Boostrap JS-->
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js" integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p" crossorigin="anonymous"></script>
+
+    <script src="/js/bootstrap.js"></script>
+</body>
+</html>
